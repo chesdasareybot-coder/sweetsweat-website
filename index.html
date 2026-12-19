@@ -119,22 +119,24 @@ section{padding:72px 0}
 .logos .chip2{color:#1c4d2e}
 
 /* donors */
-.donors .wrap{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:start}
-.donors h2{font-size:30px}
-.donors p{color:var(--m);font-size:14.5px;margin:6px 0 16px}
+.donors .wrap{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:start}
+.donors h2{font-size:34px}
+.donors p{color:var(--m);font-size:16px;line-height:1.7;margin:6px 0 16px}
 .ghost{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--g);color:var(--g);border-radius:999px;padding:0 18px;min-height:44px;font-weight:600}
 .ghost:hover{background:var(--g);color:#fff}
-.feed{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.card{background:#fff;border:1px solid var(--b);border-radius:12px;padding:16px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}
-.who{display:flex;gap:10px;align-items:center}
-.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
-.who b{display:block;font-size:15px}
-.who small{font-size:12px;color:var(--m);line-height:1.3;display:block}
-.card q{font-size:13.5px;color:#3d4a43;flex:1}
-.card .ft{flex-wrap:wrap;gap:4px;display:flex;justify-content:space-between;align-items:center}
-.card .amt{font-family:"Kantumruy Pro";font-weight:700;color:var(--gl);font-size:18px}
-.card .ago{font-size:12px;color:var(--m);display:inline-flex;gap:4px;align-items:center}
-.card .ago svg{width:14px;height:14px;color:var(--r);fill:var(--r);stroke:none}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--b);border-radius:18px;padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:14px;min-height:220px;min-width:0}
+.who{display:flex;gap:14px;align-items:center;min-width:0}
+.who>div{min-width:0;flex:1}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:24px;flex:none;overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.who b{display:block;font-size:19px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who small{font-size:14px;color:var(--m);line-height:1.4;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card q{font-size:16px;line-height:1.7;color:#3d4a43;flex:1}
+.card .ft{flex-wrap:nowrap;gap:8px;display:flex;justify-content:space-between;align-items:center}
+.card .amt{font-family:"Kantumruy Pro";font-weight:700;color:var(--gl);font-size:26px;white-space:nowrap}
+.card .ago{font-size:14px;color:var(--m);display:inline-flex;gap:4px;align-items:center}
+.card .ago svg{width:20px;height:20px;color:var(--r);fill:var(--r);stroke:none}
 
 /* app */
 .app{background:radial-gradient(ellipse at 15% 40%,#1c6a40 0,var(--g) 45%,var(--g2) 100%);color:#fff;padding:56px 0;overflow:hidden}
@@ -315,7 +317,7 @@ footer .wrap{position:relative;z-index:1}
    <a href="#about" data-en="About">អំពីយើង</a>
    <a href="#how" data-en="How it works">របៀបដំណើរការ</a>
    <a href="#partners" data-en="Partners">ដៃគូឧបត្ថម្ភ</a>
-   <a href="#donors" data-en="Donor wall">ជញ្ជាំងអ្នកបរិច្ចាគ</a>
+   <a href="#donors" data-en="Donor wall">ផ្ទាំងអ្នកបរិច្ចាគ</a>
    <a href="#app" data-en="News">ព័ត៌មាន</a>
    <a href="#contact" data-en="Contact">ទំនាក់ទំនង</a>
   </nav>
@@ -410,7 +412,7 @@ footer .wrap{position:relative;z-index:1}
  <div class="wrap">
   <div>
    <div class="eyebrow">Donor wall</div>
-   <h2 data-en="Donor wall">ជញ្ជាំងអ្នកបរិច្ចាគ</h2>
+   <h2 data-en="Donor wall">ផ្ទាំងអ្នកបរិច្ចាគ</h2>
    <p data-en="Thank you to everyone who has joined us in making a difference for Cambodian children.">សូមអរគុណដល់សប្បុរសជនទាំងអស់ ដែលបានចូលរួមកសាងអនាគតកុមារកម្ពុជា។</p>
    <a href="https://sweetsweat-admin.vercel.app/donor-wall" class="ghost"><span data-en="View all">មើលទាំងអស់</span><svg class="i"><use href="#arrow"/></svg></a>
   </div>
@@ -462,7 +464,7 @@ footer .wrap{position:relative;z-index:1}
      </div></div>
    </div>
    <div><h4 data-en="Quick links">តំណភ្ជាប់រហ័ស</h4><ul>
-    <li><a href="#" data-en="Home">ទំព័រដើម</a></li><li><a href="#about" data-en="About">អំពីយើង</a></li><li><a href="#how" data-en="How it works">របៀបដំណើរការ</a></li><li><a href="#partners" data-en="Partners">ដៃគូឧបត្ថម្ភ</a></li><li><a href="#donors" data-en="Donor wall">ជញ្ជាំងអ្នកបរិច្ចាគ</a></li><li><a href="https://sweetsweat-admin.vercel.app/">Admin</a></li><li><a href="https://sweetsweat-admin.vercel.app/donor-wall" data-en="Live Donor Wall">អេក្រង់អ្នកបរិច្ចាគផ្ទាល់</a></li><li><a href="https://sweetsweat-admin.vercel.app/transparency" data-en="Transparency">តម្លាភាព</a></li></ul></div>
+    <li><a href="#" data-en="Home">ទំព័រដើម</a></li><li><a href="#about" data-en="About">អំពីយើង</a></li><li><a href="#how" data-en="How it works">របៀបដំណើរការ</a></li><li><a href="#partners" data-en="Partners">ដៃគូឧបត្ថម្ភ</a></li><li><a href="#donors" data-en="Donor wall">ផ្ទាំងអ្នកបរិច្ចាគ</a></li><li><a href="https://sweetsweat-admin.vercel.app/">Admin</a></li><li><a href="https://sweetsweat-admin.vercel.app/donor-wall" data-en="Live Donor Wall">អេក្រង់អ្នកបរិច្ចាគផ្ទាល់</a></li><li><a href="https://sweetsweat-admin.vercel.app/transparency" data-en="Transparency">តម្លាភាព</a></li></ul></div>
    <div><h4 data-en="Our programs">គម្រោងរបស់យើង</h4><ul>
     <li data-en="Education">ការអប់រំ</li><li data-en="Health">សុខាភិបាល</li><li data-en="Nutrition">អាហារូបត្ថម្ភ</li><li data-en="Clean water">ទឹកស្អាត</li><li data-en="Environment">បរិស្ថាន</li></ul></div>
    <div><h4 data-en="Contact">ទំនាក់ទំនង</h4><ul class="contact">
@@ -488,8 +490,8 @@ let liveData=null;
 function renderLive(){
  const en=document.documentElement.lang==='en';
  const feed=document.getElementById('feed');
- const rows=(liveData?.recent?.length?liveData.recent:(liveData?.allDonors||[]).map(d=>({name:d.name,photoUrl:d.photoUrl,amountRiel:d.totalRiel,sourceLabel:en?'Donor':'អ្នកបរិច្ចាគ'}))).slice(0,5);
- feed.innerHTML=rows.length?rows.map(d=>`<article class="card reveal in"><div class="who"><span class="av" style="background:#044234">${d.photoUrl?`<img src="${esc(d.photoUrl)}" alt="">`:esc((d.name||'S').trim()[0]||'S')}</span><div><b>${esc(d.name||(en?'Anonymous donor':'អ្នកបរិច្ចាគអនាមិក'))}</b><small>${esc(d.sourceLabel||d.hospitalName||'')}</small></div></div><q>${en?'Thank you for walking for children.':'អរគុណដែលបានដើរដើម្បីកុមារ។'}</q><div class="ft"><span class="amt">${riel(d.amountRiel)}</span><span class="ago"><svg viewBox="0 0 24 24"><use href="#heart"/></svg></span></div></article>`).join('')
+ const rows=(liveData?.recent?.length?liveData.recent:(liveData?.allDonors||[]).map(d=>({name:d.name,photoUrl:d.photoUrl,amountRiel:d.totalRiel,sourceLabel:en?'Donor':'អ្នកបរិច្ចាគ'}))).slice(0,3);
+ feed.innerHTML=rows.length?rows.map(d=>`<article class="card reveal in"><div class="who"><span class="av" style="background:#044234">${d.photoUrl?`<img src="${esc(d.photoUrl)}" alt="">`:esc((d.name||'S').trim()[0]||'S')}</span><div><b title="${esc(d.name||'')}">${esc(d.name||(en?'Anonymous donor':'អ្នកបរិច្ចាគអនាមិក'))}</b><small>${esc(d.sourceLabel||d.hospitalName||'')}</small></div></div><q>${en?'Thank you for walking for children.':'អរគុណដែលបានដើរដើម្បីកុមារ។'}</q><div class="ft"><span class="amt">${riel(d.amountRiel)}</span><span class="ago"><svg viewBox="0 0 24 24"><use href="#heart"/></svg></span></div></article>`).join('')
  :`<article class="card reveal in"><b>${!liveData?(en?'Loading donors…':'កំពុងផ្ទុកអ្នកបរិច្ចាគ…'):(en?'No donations yet':'មិនទាន់មានអ្នកបរិច្ចាគទេ')}</b><p>${!liveData?(en?'Live from Admin':'ផ្ទាល់ពី Admin'):(en?'Be the first donor.':'ក្លាយជាអ្នកបរិច្ចាគដំបូង។')}</p></article>`;
  const sponsors=liveData?.sponsors||[];
  const box=document.getElementById('sponsorLogos');
