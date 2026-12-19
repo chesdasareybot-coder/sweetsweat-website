@@ -359,7 +359,6 @@ footer .wrap{position:relative;z-index:1}
    <div class="live">
     <span class="dot"></span><span data-en="Live from Admin">ផ្ទាល់ពី Admin</span>
     <b><span id="live">24</span> <span style="font-family:'Kantumruy Pro';font-size:14px;font-weight:500" data-en="walkers joined">អ្នកដើរបានចូលរួម</span></b>
-    <div class="avs"><i style="background:#e11d2a">ស</i><i style="background:#d9a521">វ</i><i style="background:#1e7a4a">ច</i><i style="background:#0b3d91">គ</i><i style="background:#9b2c8f">ល</i><i style="background:#0f4a2e">+</i></div>
    </div>
   </div>
  </div>
@@ -522,8 +521,7 @@ mn.querySelectorAll('a').forEach(a=>a.onclick=()=>{mn.classList.remove('open');b
 // counters
 const fmt=n=>n.toLocaleString('en-US');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function count(){document.querySelectorAll('.count').forEach(el=>{const to=+el.dataset.to;if(reduce){el.textContent=fmt(to);return}
- let s=null;const f=t=>{s??=t;const p=Math.min((t-s)/1600,1);el.textContent=fmt(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+function count(){document.querySelectorAll('.count').forEach(el=>{el.textContent=fmt(+el.dataset.to)})}
 count();
 
 
