@@ -475,7 +475,7 @@ footer .wrap{position:relative;z-index:1}
     <p data-en="Subscribe for updates on events and our programs.">ចុះឈ្មោះដើម្បីទទួលព័ត៌មានអំពីព្រឹត្តិការណ៍ និងគម្រោងរបស់យើង។</p>
     <form id="nl"><label for="em" class="sr" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" required placeholder="អ៊ីមែលរបស់អ្នក" data-ph-en="Your email"><button data-en="Subscribe">ចុះឈ្មោះ</button></form></div>
   </div>
-  <div class="copy"><span>© 2025 Sweet Sweat Cambodia. <span data-en="All rights reserved.">រក្សាសិទ្ធិគ្រប់យ៉ាង។</span></span>
+  <div class="copy"><span>© <span id="year">2026</span> Sweet Sweat Cambodia. <span data-en="All rights reserved.">រក្សាសិទ្ធិគ្រប់យ៉ាង។</span></span>
    <nav><a href="https://sweetsweat-admin.vercel.app/privacy" data-en="Privacy policy">គោលការណ៍ឯកជនភាព</a><a href="https://sweetsweat-admin.vercel.app/about" data-en="Terms of use">លក្ខខណ្ឌនៃការប្រើប្រាស់</a><a href="https://sweetsweat-admin.vercel.app/transparency" data-en="Transparency">តម្លាភាព</a></nav></div>
  </div>
 </footer>
@@ -497,6 +497,7 @@ function renderLive(){
  const box=document.getElementById('sponsorLogos');
  if(sponsors.length){box.innerHTML=sponsors.slice(0,6).map(sp=>{const img=sp.logoUrl||sp.imageUrl||sp.adImageUrl||'';const name=sp.businessName||sp.name||'Sponsor';return `<div class="sponsor-real">${img?`<img src="${esc(img)}" alt="${esc(name)}">`:esc(name)}</div>`}).join('')}
 }
+document.getElementById('year').textContent=new Date().getFullYear();
 renderLive();
 fetch(API,{headers:{Accept:'application/json'}}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
  liveData=d;const t=d.totals||{};
