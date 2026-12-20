@@ -273,6 +273,25 @@ footer .wrap{position:relative;z-index:1}
 .live{background:rgba(3,53,40,.88);border:1px solid rgba(255,201,77,.45)}
 .lang button[aria-pressed=true]{background:#FFC94D;color:#033528}
 @media(max-width:900px){.hero-img::before{background:linear-gradient(180deg,rgba(4,66,52,.25),#044234 95%)}}
+
+/* Dark mode contrast polish Dec 20 2026 */
+@media (prefers-color-scheme:dark){
+ :root{--t:#F4FFF7;--m:#D7E8DC;--bg:#062E22;--b:#2E6650;--g:#BFEAD2;--gl:#9BE3B4;--gold:#FFD166;--sh:0 10px 30px rgba(0,0,0,.45)}
+ body{background:linear-gradient(155deg,#021F17,#044234 58%,#021F17);color:#F4FFF7}
+ header.nav,.menu{background:#062E22;color:#F4FFF7;border-bottom-color:#FFC94D}
+ .menu a,.login{color:#F4FFF7}.login{background:#0B5845;border-color:#9BE3B4}
+ section.how,section.donors{background:#062E22}section.sponsors{background:#042A1F}
+ .step,.card,.logos div,.stats{background:#0A3D2C;color:#F4FFF7;border-color:#2E6650}
+ .step h3,.stat b,.card .amt,h2{color:#BFEAD2}.step p,.card q,.who small,.card .ago,.stat small,.how p.intro,.sp-grid p,.donors p{color:#D7E8DC}
+ .ghost,.btn-ghost{background:#fff;color:#044234;border-color:#fff}
+ .screen{background:#062E22;color:#F4FFF7}.screen .big{color:#9BE3B4}.screen .hd,.screen .meta{color:#D7E8DC}
+ .news input{background:#062E22;color:#fff}.news input::placeholder{color:#D7E8DC}
+}
+
+.sponsor-search{position:sticky;top:92px;z-index:40;display:flex;gap:10px;align-items:center;background:#fff;border:2px solid #0B5845;border-radius:999px;padding:8px 16px;box-shadow:var(--sh);margin:0 0 22px}
+.sponsor-search input{flex:1;border:0;outline:0;font:inherit;color:#044234;background:transparent;min-width:0}
+@media(max-width:900px){.sponsor-search{top:88px}}
+@media(prefers-color-scheme:dark){.sponsor-search{background:#062E22;border-color:#9BE3B4}.sponsor-search input{color:#fff}.sponsor-search input::placeholder{color:#D7E8DC}}
 </style>
 </head>
 <body>
@@ -395,9 +414,9 @@ footer .wrap{position:relative;z-index:1}
    <div class="eyebrow">Our sponsors</div>
    <h2 data-en="Our partners">ដៃគូឧបត្ថម្ភរបស់យើង</h2>
    <p data-en="Businesses can sponsor with a free 30-day trial.">អាជីវកម្មចូលរួមឧបត្ថម្ភ សាកល្បងឥតគិតថ្លៃ ៣០ ថ្ងៃ</p>
-   <a href="https://t.me/sweet_sweat_login_bot?start=sponsor" target="_blank" rel="noopener" class="link"><span data-en="Become a partner">ក្លាយជាដៃគូឧបត្ថម្ភ</span><svg class="i"><use href="#arrow"/></svg></a>
+   <a href="https://t.me/Put_Sophearith" target="_blank" rel="noopener" class="link"><span data-en="Become a partner · Telegram @Put_Sophearith">ក្លាយជាដៃគូឧបត្ថម្ភ · Telegram @Put_Sophearith</span><svg class="i"><use href="#arrow"/></svg></a>
   </div>
-  <div class="logos" id="sponsorLogos" aria-label="Sponsors">
+  <label class="sponsor-search"><svg class="i"><use href="#search"/></svg><input id="sponsorSearch" type="search" placeholder="ស្វែងរកអ្នកឧបត្ថម្ភ… / Search sponsors…" aria-label="Search sponsors"></label><div class="logos" id="sponsorLogos" aria-label="Sponsors">
    <div class="empty-slot" data-en="Sponsor space">កន្លែងផ្សព្វផ្សាយ</div>
    <div class="empty-slot" data-en="Sponsor space">កន្លែងផ្សព្វផ្សាយ</div>
    <div class="empty-slot" data-en="Sponsor space">កន្លែងផ្សព្វផ្សាយ</div>
@@ -459,7 +478,7 @@ footer .wrap{position:relative;z-index:1}
       <a href="https://www.facebook.com/sweetsweat.khmer" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a>
       <a href="#" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
       <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
-      <a href="https://t.me/sweet_sweat_login_bot?start=sponsor" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m21.5 3.5-19 7.3c-1.3.5-1.3 1.3-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.3-1.3z"/></svg></a>
+      <a href="https://t.me/Put_Sophearith" target="_blank" rel="noopener" aria-label="Telegram @Put_Sophearith" title="Telegram @Put_Sophearith"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m21.5 3.5-19 7.3c-1.3.5-1.3 1.3-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.3-1.3z"/></svg></a>
       <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a>
      </div></div>
    </div>
@@ -539,5 +558,5 @@ document.getElementById('nl').onsubmit=e=>{e.preventDefault();e.target.reset();t
 document.querySelectorAll('.donate').forEach(b=>b.onclick=e=>{e.preventDefault();toast(isEn()?'Donation page coming soon ❤':'ទំព័របរិច្ចាគនឹងមកដល់ឆាប់ៗ ❤')});
 
 </script>
-</body>
+<script>document.getElementById('sponsorSearch')?.addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('.logos > div').forEach(el=>{el.style.display=!q||el.textContent.toLowerCase().includes(q)?'':'none'})});</script></body>
 </html>
